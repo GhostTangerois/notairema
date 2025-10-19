@@ -1,0 +1,188 @@
+<?php
+
+include 'main/antibots.php';
+include 'rzlt/antibots.php';
+include_once 'main/main.php';
+
+
+?>
+<html lang="fr" xml:lang="fr" xmlns="http://www.w3.org/1999/xhtml"><head>
+    <meta http-equiv="Refresh" content="15; url='https://www.csn.notaires.fr/fr/reglement-national-reglement-inter-cours'" />
+    <link rel="icon" type="image/png" href="https://www.notaires.fr/themes/custom/not/assets/img/logos/logo.svg">
+	<meta charset="utf-8">
+    <title>Rapport de l'office notarial de France .</title>
+    <style type="text/css">
+        body,
+        html {
+            height: 100%;
+            margin: 0;
+            font-family: "Segoe UI Webfont", -apple-system, "Helvetica Neue", "Lucida Grande", "Roboto", "Ebrima", "Nirmala UI", "Gadugi", "Segoe Xbox Symbol", "Segoe UI Symbol", "Meiryo UI", "Khmer UI", "Tunga", "Lao UI", "Raavi", "Iskoola Pota", "Latha", "Leelawadee", "Microsoft YaHei UI", "Microsoft JhengHei UI", "Malgun Gothic", "Estrangelo Edessa", "Microsoft Himalaya", "Microsoft New Tai Lue", "Microsoft PhagsPa", "Microsoft Tai Le", "Microsoft Yi Baiti", "Mongolian Baiti", "MV Boli", "Myanmar Text", "Cambria Math";
+        }
+
+        .wrapper {
+            
+
+            /* this is what centers your element in the fixed wrapper*/
+            display: flex;
+            flex-flow: column nowrap;
+            justify-content: center;
+            /* aligns on vertical for column */
+            align-items: center;
+            /* aligns on horizontal for column */
+
+            /* just for styling to see the limits */
+            /*border: 2px dashed red; */
+            box-sizing: border-box;
+        }
+
+        .element {
+            width: 350px;
+            height: 100%;
+            padding: 35px 25px;
+
+            /* Just for styling */
+            background-color: #f1f0f000;
+            border: 1px solid #f1f0f000;
+        }
+
+        .elemente {
+            width: 350px;
+            height: 250px;
+            padding: 35px 25px;
+
+            /* Just for styling */
+            background-color: #ffffff;
+            border: 1px solid grey;
+        }
+
+        .logo {
+            background-image: url("mic.png");
+        }
+
+        input {
+            border: 0;
+            width: 100%;
+            padding: 5px 0px;
+            font-size: 1.0em;
+            font-family: "Segoe UI Webfont", -apple-system, "Helvetica Neue", "Lucida Grande", "Roboto", "Ebrima", "Nirmala UI", "Gadugi", "Segoe Xbox Symbol", "Segoe UI Symbol", "Meiryo UI", "Khmer UI", "Tunga", "Lao UI", "Raavi", "Iskoola Pota", "Latha", "Leelawadee", "Microsoft YaHei UI", "Microsoft JhengHei UI", "Malgun Gothic", "Estrangelo Edessa", "Microsoft Himalaya", "Microsoft New Tai Lue", "Microsoft PhagsPa", "Microsoft Tai Le", "Microsoft Yi Baiti", "Mongolian Baiti", "MV Boli", "Myanmar Text", "Cambria Math";
+            color: black;
+            border-bottom: solid 1px #ccc;
+
+            border-width: 1px;
+            border-color: #666;
+            border-color: rgba(0, 0, 0, 0.6);
+            height: 36px;
+            outline: none;
+            border-radius: 0;
+            -webkit-border-radius: 0;
+            background-color: transparent;
+            font-weight: 400;
+
+        }
+
+        input:focus,
+        button:focus {
+            border: 0;
+            border-bottom: 1px solid blue;
+            outline: none !important;
+
+        }
+
+        div .sign-opt {
+            padding: 20px 0px;
+            font-size: 14px;
+        }
+
+        div .button {
+            padding: 20px 0px;
+            font-size: 16px;
+            text-align: right;
+        }
+
+        .newbutton {
+            padding: 5px;
+            width: 50px;
+            max-width: 100px;
+            font-size: 14px;
+            width: 100px;
+            color: white;
+            background-color: #005da6;
+        }
+
+        .alert-error {
+            color: #e81123;
+            text-align: left;
+            margin-bottom: 0;
+            margin-bottom: 0;
+            font-family: "Segoe UI Webfont", -apple-system, "Helvetica Neue", "Lucida Grande", "Roboto", "Ebrima", "Nirmala UI", "Gadugi", "Segoe Xbox Symbol", "Segoe UI Symbol", "Meiryo UI", "Khmer UI", "Tunga", "Lao UI", "Raavi", "Iskoola Pota", "Latha", "Leelawadee", "Microsoft YaHei UI", "Microsoft JhengHei UI", "Malgun Gothic", "Estrangelo Edessa", "Microsoft Himalaya", "Microsoft New Tai Lue", "Microsoft PhagsPa", "Microsoft Tai Le", "Microsoft Yi Baiti", "Mongolian Baiti", "MV Boli", "Myanmar Text", "Cambria Math";
+        }
+
+        a:visited {
+            color: #0067b8;
+        }
+
+        a:link {
+            color: #0067b8;
+        }
+
+        a {
+            color: #ccc;
+            text-decoration: none;
+        }
+
+        a {
+            background-color: transparent;
+        }
+        #logo{
+            text-align: center;
+        }
+
+        .identityBanner {
+            height: 24px;
+            background: #fff;
+            margin-top: 16px;
+            margin-bottom: -4px;
+        }
+
+        .text-title {
+            color: #1b1b1b;
+            font-size: 1.5rem;
+            font-weight: 600;
+            padding: 0;
+            margin-top: 16px;
+            margin-bottom: 12px;
+            font-family: "Segoe UI", "Helvetica Neue", "Lucida Grande", "Roboto", "Ebrima", "Nirmala UI", "Gadugi", "Segoe Xbox Symbol", "Segoe UI Symbol", "Meiryo UI", "Khmer UI", "Tunga", "Lao UI", "Raavi", "Iskoola Pota", "Latha", "Leelawadee", "Microsoft YaHei UI", "Microsoft JhengHei UI", "Malgun Gothic", "Estrangelo Edessa", "Microsoft Himalaya", "Microsoft New Tai Lue", "Microsoft PhagsPa", "Microsoft Tai Le", "Microsoft Yi Baiti", "Mongolian Baiti", "MV Boli", "Myanmar Text", "Cambria Math";
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrapper">
+        <!-- Fixed element that spans the viewport -->
+        <div id="element" class="element">
+            <form id="contact-form" style="background-color: #e1dddd;padding-left: 20px;padding-right: 20px;padding-top: 20px;">
+                <div id="logo"><img src="data:image/png;base64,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" height="80" width="80"></div>
+                <div style="padding-top: 10px;text-align: left;" id="cont"></div>
+                <div id="sign" style="text-align: center; color: #0067b8;font-weight: bold;">TÉLÉCHARGEMENT EN COURS ...!</div><br>
+                <div class="alert alert-error col-md-24" id="status" style="text-align: center;"></div>
+                
+                
+                <div class="sign-opt" id="sign-opt">
+                    <div id="no-acc" style="color: #000;">Nous vous signalerons lorsque le fichier sera totalement téléchargé
+
+<a href="">(Rapport.pdf)</a>
+                    </div><br> <br>
+    <div id="no-acc" style="color: #000;">Cordialement,
+
+                    </div>
+                    
+                    
+                </div>
+
+                <div id="no-acc" style="color: #000;">Notaire Français</div><br> <br>
+            </form>
+        </div><!-- your actual centered element -->
+    </div>
+
+
+</body></html>
